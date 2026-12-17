@@ -15,46 +15,10 @@
   <img src="https://img.shields.io/badge/Seguridad-Control_de_Acceso-161b22?style=flat-square" alt="Control de Acceso" />
 </div>
 
----
-
-### Proyectos & Sistemas
-
-**MCA Corporation (sistemas full-stack con soporte móvil)**
-- **MCA SPEND:** Plataforma de control de gastos de construcción.
-- **MCA CONTAX:** Conciliación automatizada de SAT y pedidos.
-- **MCA IDSE MANAGEMENT:** Gestión de empleados y registros IMSS.
-- **Automatización:** Scripts en Bash para backups de bases de datos.
-
-**Freelance & Desarrollo independiente**
-- **[exzdev.com](https://exzdev.com):** Portafolio y estudio de desarrollo web.
-- **[Pilates 369 Club](https://pilates369club.com):** Sitio web bilingüe y sistema de reservas de clases.
-- **SYNCRO:** Sistema de gestión de inventario.
-
-**Repositorios públicos destacados**
-
-<div align="center">
-  <a href="https://github.com/Fztynn/Diagnostico-Medico"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Fztynn&repo=Diagnostico-Medico&theme=dark_github_repocard&hide_border=true" alt="Diagnostico-Medico" /></a>
-  <a href="https://github.com/Fztynn/FoodGardenSystem"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Fztynn&repo=FoodGardenSystem&theme=dark_github_repocard&hide_border=true" alt="FoodGardenSystem" /></a>
-</div>
-
----
-
-### Certificaciones
-
-- **Conceptos Básicos de Redes** — Cisco Networking Academy (2026)
-- **Introducción a la Ciberseguridad** — Cisco Networking Academy (2025)
-- **Introducción a la Ciberseguridad** — Movistar Conecta Empleo (2025)
-
----
-
-### Stats & Lenguajes
-
 <div align="center">
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=Fztynn&show_icons=true&include_all_commits=true&theme=dark_github&hide_border=true" alt="GitHub Stats" />
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Fztynn&layout=donut&theme=dark_github&hide_border=true" alt="Top Languages" />
 </div>
-
----
 
 ### Contribuciones
 
