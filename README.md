@@ -20,8 +20,3 @@
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Fztynn&layout=donut&theme=dark_github&hide_border=true" alt="Top Languages" />
 </div>
 
-### Contribuciones
-
-<div align="center">
-  <img src="https://ghchart.rshah.org/Fztynn" alt="Contribuciones de Fztynn" width="100%" />
-</div>
