@@ -1,20 +1,4 @@
 <div align="center">
-  <h1>Julio Exzacarias (Fztynn)</h1>
-  <p><strong>Full-Stack Software Developer & IT Infrastructure</strong> · Tijuana, B.C., México</p>
-
-  <p>
-    23 year old systems engineer focused on <strong>networks, cybersecurity and full-stack software development</strong>.<br/>
-    Currently working as a private developer at <strong>MCA Corporation</strong>.
-  </p>
-
-  <p>
-    <a href="https://exzdev.com">exzdev.com</a>  ·  <a href="https://www.linkedin.com/in/julio-exzacarias-a60353380/">LinkedIn</a>  ·  <a href="https://github.com/Fztynn?tab=repositories">GitHub</a>
-  </p>
-</div>
-
-### Tech Stack & Infraestructura
-
-<div align="center">
   <p><strong>Desarrollo & Bases de datos</strong></p>
   <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,nodejs,py,cs,php,tailwind,vite,prisma,postgres,mysql,pnpm&theme=dark&perline=14" alt="Dev Stack" />
 
