@@ -12,17 +12,6 @@
   </p>
 </div>
 
----
-
-### Sobre mí
-
-- **Rol actual:** Full-Stack Software Developer & IT Infrastructure en **MCA Corporation** (desde mayo de 2026).
-- **Formación:** Ingeniería en Sistemas Computacionales con enfoque en ciberseguridad en el **Instituto Tecnológico de Tijuana** (desde 2021).
-- **Freelance:** Desarrollo web full-stack bajo **[exzdev.com](https://exzdev.com)**.
-- **Seguridad electrónica:** Instalación de sistemas CCTV (**Dahua**, **Hikvision**, **PoE**) y **control de acceso**.
-
----
-
 ### Tech Stack & Infraestructura
 
 <div align="center">
